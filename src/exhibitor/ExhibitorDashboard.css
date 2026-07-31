@@ -1,0 +1,16 @@
+/* Reuse attendee dashboard base styles or extend them */
+.exhibitor-dock {
+  gap: 4px !important;
+  padding: 6px 12px !important;
+  max-width: 98vw;
+  overflow-x: auto;
+}
+
+.exhibitor-dock::-webkit-scrollbar {
+  height: 4px;
+}
+
+.exhibitor-dock::-webkit-scrollbar-thumb {
+  background: rgba(34, 211, 238, 0.3);
+  border-radius: 4px;
+}

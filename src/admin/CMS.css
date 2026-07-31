@@ -1,0 +1,462 @@
+/* ==========================================================================
+   CMS Page - Dedicated External CSS
+   ========================================================================== */
+
+.cms-page-container {
+  padding: 2rem;
+  background-color: #070d1b;
+  min-height: 100vh;
+  color: #f3f4f6;
+  font-family: inherit;
+}
+
+.cms-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Page Header */
+.cms-page-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 1rem;
+}
+
+.cms-breadcrumb {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-bottom: 0.35rem;
+}
+
+.cms-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.25rem 0;
+}
+
+.cms-subtitle {
+  font-size: 0.875rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* Tabs Navigation */
+.cms-tabs-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.cms-tab-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: transparent;
+  border: 1px solid transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cms-tab-btn:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.cms-tab-btn.active {
+  background-color: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.2);
+}
+
+/* Homepage Grid */
+.cms-homepage-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .cms-homepage-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.cms-card-item {
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.85rem;
+  padding: 1.25rem;
+  box-shadow: 0 4px 15px -2px rgba(0, 0, 0, 0.3);
+}
+
+.flex-row-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cms-item-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.cms-item-desc {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin: 0.2rem 0 0 0;
+}
+
+/* Action Bar */
+.cms-action-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+.cms-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+
+.cms-btn.primary {
+  background-color: #38bdf8;
+  color: #070d1b;
+}
+
+.cms-btn.primary:hover {
+  background-color: #0ea5e9;
+}
+
+.cms-btn.secondary {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cms-btn.secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.cms-btn.sm {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+/* Cards & Lists */
+.cms-card {
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+}
+
+.cms-divide-list {
+  display: flex;
+  flex-direction: column;
+  divide-color: rgba(255, 255, 255, 0.05);
+}
+
+.cms-divide-list > div + div {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.cms-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+}
+
+.cms-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.cms-meta-date, .cms-meta-views {
+  font-size: 0.65rem;
+  color: #6b7280;
+}
+
+.cms-badge {
+  font-size: 0.65rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.cms-badge.success {
+  background-color: rgba(52, 211, 153, 0.1);
+  color: #34d399;
+}
+
+.cms-badge.neutral {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #94a3b8;
+}
+
+.cms-badge.info {
+  background-color: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+}
+
+.cms-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.cms-icon-btn {
+  padding: 0.4rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.cms-icon-btn:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.cms-icon-btn.danger:hover {
+  color: #f87171;
+  background-color: rgba(248, 113, 113, 0.1);
+}
+
+/* Gallery Grid */
+.cms-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .cms-gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cms-gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.cms-gallery-item {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cms-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cms-gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: opacity 0.2s ease;
+}
+
+.cms-gallery-item:hover .cms-gallery-overlay {
+  opacity: 1;
+}
+
+.cms-overlay-btn {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.cms-overlay-btn.danger {
+  background: rgba(248, 113, 113, 0.2);
+  color: #f87171;
+}
+
+/* Sponsors List Styles */
+.cms-sponsor-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cms-sponsor-icon-box {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cms-sponsor-sub {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.15rem;
+}
+
+.cms-sponsor-tier {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.cms-sponsor-link {
+  font-size: 0.65rem;
+  color: #6b7280;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.cms-sponsor-link:hover {
+  color: #38bdf8;
+}
+
+.tier-platinum { color: #38bdf8; }
+.tier-gold { color: #facc15; }
+.tier-silver { color: #94a3b8; }
+.tier-bronze { color: #fb923c; }
+
+/* Modals */
+.cms-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.cms-modal-box {
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.cms-modal-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cms-modal-header h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.cms-close-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.cms-modal-form {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cms-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.cms-form-group label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.cms-form-group input,
+.cms-form-group textarea,
+.cms-form-group select {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  color: #ffffff;
+  font-size: 0.875rem;
+  outline: none;
+  font-family: inherit;
+}
+
+.cms-form-group input:focus,
+.cms-form-group textarea:focus,
+.cms-form-group select:focus {
+  border-color: #38bdf8;
+}
+
+.cms-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.cms-modal-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  background-color: rgba(0, 0, 0, 0.2);
+}

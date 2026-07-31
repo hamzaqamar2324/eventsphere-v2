@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cinzel: "Cinzel", serif;
+  --font-inter: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-expo-900: #08080c;
+  --color-expo-800: #0f1018;
+  --color-expo-700: #161822;
+  --color-expo-600: #1e2030;
+  --color-gold-400: #c8a84e;
+  --color-gold-500: #b8942e;
+  --color-gold-600: #9a7b20;
+  --color-ice-400: #8ab4f8;
+  --color-ice-500: #669df6;
+  --color-glass-bg: rgba(15,16,24,0.7);
+  --color-glass-border: rgba(255,255,255,0.08);
+
+  --color-navy-bg: #07111F;
+  --color-navy-DEFAULT: #0F172A;
+  --color-navy-card: #101827;
+  --color-navy-50: #1E293B;
+  --color-navy-100: #1A2536;
+  --color-navy-200: #243352;
+
+  --color-accent-DEFAULT: #38BDF8;
+  --color-accent-sky: #0EA5E9;
+  --color-accent-blue: #3B82F6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overscroll-behavior: none;
+  background: #08080c;
+}
+
+body {
+  background: #08080c;
+  color: #e8e6e1;
+  overflow-x: hidden;
+  font-family: "Inter", sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c8a84e;
+  border-radius: 2px;
+}
+
+::selection {
+  background: rgba(200, 168, 78, 0.3);
+  color: #fff;
+}
+
+@layer components {
+  .glass {
+    background-color: rgba(16, 24, 39, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  .glass-hover {
+    transition: all 0.3s ease;
+  }
+  .glass-hover:hover {
+    background-color: rgba(30, 41, 59, 0.4);
+    border-color: rgba(56, 189, 248, 0.2);
+  }
+  .card {
+    background-color: #101827;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 0.75rem;
+  }
+}
+
+/* ============================================================
+   ADMIN PANEL PROFESSIONAL LAYOUT SYSTEM
+   ============================================================ */
+
+.admin-layout-root {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #070A12;
+  color: #fff;
+  overflow: hidden;
+  position: relative;
+}
+
+.admin-main-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  min-width: 0;
+  background-color: #070A12;
+  transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Logic: Desktop par Sidebar fixed hai, isliye hum Content Wrapper ko margin dete hain */
+@media (min-width: 1024px) {
+  .admin-main-wrapper {
+    margin-left: 260px; /* Sidebar expanded width */
+  }
+  .admin-main-wrapper.collapsed {
+    margin-left: 76px; /* Sidebar collapsed width */
+  }
+}
+
+/* Mobile par koi margin nahi hota kyunki sidebar overflow karta hai */
+@media (max-width: 1023px) {
+  .admin-main-wrapper {
+    margin-left: 0 !important;
+  }
+}
+
+.admin-main-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Content ko horizontally center karta hai */
+}
+
+/* Professional Content Container: Badi screens par content ko phailne se rokta hai */
+.admin-container {
+  width: 100%;
+  max-width: 1360px; 
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Mobile optimizations */
+@media (max-width: 640px) {
+  .admin-main-content {
+    padding: 20px 16px;
+  }
+  .admin-container {
+    gap: 24px;
+  }
+}

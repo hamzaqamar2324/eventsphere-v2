@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#c8a84e"/><stop offset="100%" style="stop-color:#9a7b20"/></linearGradient></defs>
+  <rect width="64" height="64" rx="12" fill="#08080c"/>
+  <polygon points="32,12 52,32 32,52 12,32" fill="none" stroke="url(#g)" stroke-width="2"/>
+  <polygon points="32,22 42,32 32,42 22,32" fill="rgba(200,168,78,0.15)"/>
+  <text x="32" y="38" text-anchor="middle" fill="url(#g)" font-family="Georgia,serif" font-size="18" font-weight="bold">E</text>
+</svg>

@@ -1,0 +1,334 @@
+/* ==========================================
+   1. Main Wrapper & Layout
+   ================================---------- */
+.um-wrapper {
+  width: 100%;
+  padding: 24px 32px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.um-header-section {
+  margin-bottom: 24px;
+}
+
+.um-add-user-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(to right, #38bdf8, #2563eb);
+  color: #0b0f19;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.2);
+}
+
+.um-add-user-btn:hover {
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4);
+  transform: translateY(-1px);
+}
+
+/* ==========================================
+   2. Stats Cards Grid
+   ================================---------- */
+.um-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 640px) {
+  .um-stats-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+.um-stat-card {
+  background-color: #0b0f19;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 18px 20px;
+  transition: all 0.3s ease;
+}
+
+.um-stat-card:hover {
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.um-stat-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.um-stat-value {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-top: 6px;
+  margin-bottom: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.um-val-white { color: #ffffff; }
+.um-val-orange { color: #fb923c; }
+.um-val-accent { color: #38bdf8; }
+.um-val-gray { color: #d1d5db; }
+.um-val-emerald { color: #34d399; }
+
+/* ==========================================
+   3. Search Bar Container & Input Styling
+   ================================---------- */
+.um-search-container {
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.um-search-container input,
+.um-search-container .search-input,
+.um-search-container div[class*="search"] {
+  width: 100% !important;
+}
+
+.um-search-container form, 
+.um-search-container > div {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.um-search-container input {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 10px !important;
+  padding: 10px 14px 10px 38px !important;
+  color: #ffffff !important;
+  font-size: 0.875rem !important;
+  outline: none !important;
+  width: 100% !important;
+}
+
+.um-search-container input:focus {
+  border-color: #38bdf8 !important;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.15) !important;
+}
+
+/* ==========================================
+   4. DataTable & Rows Spacing Styling
+   ================================---------- */
+.um-table-container {
+  padding: 0 8px;
+}
+
+.um-table-container table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 6px;
+}
+
+.um-table-container th {
+  padding: 14px 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.um-table-container td {
+  padding: 16px;
+  background-color: rgba(255, 255, 255, 0.01);
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.um-table-container tr td:first-child {
+  border-left: 1px solid rgba(255, 255, 255, 0.03);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.um-table-container tr td:last-child {
+  border-right: 1px solid rgba(255, 255, 255, 0.03);
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.um-table-container tr:hover td {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.um-pagination-container {
+  padding: 16px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ==========================================
+   5. User Cell, Avatar & Actions
+   ================================---------- */
+.um-user-cell {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.um-user-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(to bottom right, rgba(56, 189, 248, 0.25), rgba(37, 99, 235, 0.25));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  flex-shrink: 0;
+}
+
+.um-user-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.um-user-email {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin: 2px 0 0 0;
+}
+
+.um-meta-text {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.um-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.um-action-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  color: #9ca3af;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.um-btn-key:hover {
+  color: #38bdf8;
+  background-color: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.2);
+}
+
+.um-btn-edit:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.um-btn-suspend:hover {
+  color: #fb923c;
+  background-color: rgba(251, 146, 60, 0.1);
+  border-color: rgba(251, 146, 60, 0.2);
+}
+
+.um-btn-delete:hover {
+  color: #f87171;
+  background-color: rgba(248, 113, 113, 0.1);
+  border-color: rgba(248, 113, 113, 0.2);
+}
+
+/* ==========================================
+   6. Create User Modal Form & Custom Footer
+   ================================---------- */
+.um-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 4px 0 0 0;
+}
+
+.um-form-row {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .um-form-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.um-modal-form label,
+.um-modal-form span[class*="label"],
+.um-modal-form .label {
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  color: #9ca3af !important;
+  margin-bottom: 6px !important;
+  display: block !important;
+}
+
+.um-modal-form input,
+.um-modal-form select,
+.um-modal-form .input-field,
+.um-modal-form .select-field {
+  width: 100% !important;
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 10px !important;
+  padding: 11px 14px !important;
+  color: #ffffff !important;
+  font-size: 0.875rem !important;
+  outline: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.um-modal-form input:focus,
+.um-modal-form select:focus,
+.um-modal-form .input-field:focus,
+.um-modal-form .select-field:focus {
+  border-color: #38bdf8 !important;
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15) !important;
+}
+
+.um-modal-form input::placeholder {
+  color: #6b7280 !important;
+}
+
+.um-modal-form select option {
+  background-color: #0b0f19 !important;
+  color: #ffffff !important;
+  padding: 10px !important;
+}
+
+/* Modal Custom Footer Alignment */
+.um-modal-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 12px !important;
+  padding-top: 20px !important;
+  margin-top: 8px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}

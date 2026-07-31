@@ -1,0 +1,336 @@
+/* ========== Page Base ========== */
+.contact-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  padding: 80px 40px 60px 40px;
+  box-sizing: border-box;
+}
+.custom-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #22d3ee rgba(255, 255, 255, 0.05);
+}
+.custom-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background-color: #22d3ee;
+  border-radius: 10px;
+  border: 2px solid #020617;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(ellipse at top, transparent 0%, #020617 70%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ========== Glass Card Base ========== */
+.glass-card {
+  background: rgba(17, 24, 39, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background 0.3s ease, border 0.3s ease;
+}
+.glass-card:hover {
+  background: rgba(17, 24, 39, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ========== Content Wrapper ========== */
+.contact-content-wrapper {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ========== Header ========== */
+.contact-header {
+  text-align: center;
+}
+.header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 100px;
+  background: rgba(34,211,238,0.12);
+  border: 1px solid rgba(34,211,238,0.25);
+  margin-bottom: 12px;
+  color: #22d3ee;
+  font-size: 11px;
+  font-family: monospace;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.main-heading {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+.gradient-text {
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.sub-heading {
+  color: rgba(148,163,184,0.8);
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ========== Main Grid ========== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* ========== Left Column ========== */
+.contact-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Card Styles */
+.contact-details-card,
+.policy-card {
+  padding: 24px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card-title {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding-bottom: 12px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.contact-icon {
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(34,211,238,0.1);
+  color: #22d3ee;
+  flex-shrink: 0;
+  display: flex;
+}
+.contact-item h4 {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+.contact-item p {
+  color: rgba(148,163,184,0.8);
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.policy-card p {
+  color: rgba(148,163,184,0.75);
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.6;
+}
+.social-section {
+  padding-top: 8px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.social-section h4 {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+.social-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.social-link {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: rgba(203,213,225,0.8);
+  font-size: 12px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.social-link:hover {
+  background: rgba(34,211,238,0.1);
+  border-color: rgba(34,211,238,0.3);
+  color: #22d3ee;
+}
+
+/* ========== Right Column ========== */
+.contact-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Form Card */
+.form-card {
+  padding: 28px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.form-subtitle {
+  color: rgba(148,163,184,0.75);
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+.success-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(52,211,153,0.1);
+  border: 1px solid rgba(52,211,153,0.3);
+  color: #34d399;
+  font-size: 14px;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.form-group {
+  flex: 1;
+  min-width: 140px;
+}
+.form-group label {
+  display: block;
+  color: rgba(203,213,225,0.9);
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: #fff;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #22d3ee;
+}
+.form-group textarea {
+  resize: vertical;
+}
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: opacity 0.2s ease;
+  margin-top: 4px;
+}
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+/* Map Card */
+.map-card {
+  padding: 8px;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 180px;
+}
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  background: rgba(15,23,42,0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+.map-title {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+.map-address {
+  color: rgba(148,163,184,0.6);
+  font-size: 11px;
+}
+
+/* ========== Responsive Adjustments ========== */
+@media (max-width: 768px) {
+  .contact-page {
+    padding: 50px 16px 30px 16px;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .form-row {
+    flex-direction: column;
+  }
+  .main-heading {
+    font-size: 2rem;
+  }
+  .sub-heading {
+    font-size: 0.95rem;
+  }
+}

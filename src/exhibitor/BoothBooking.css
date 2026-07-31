@@ -1,0 +1,319 @@
+/* BoothBooking.css */
+
+.booth-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  padding-bottom: 80px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.booth-header {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 24px 32px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.booth-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #22d3ee;
+  margin-bottom: 6px;
+}
+
+.booth-header p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.booth-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 900px) {
+  .booth-layout {
+    grid-template-columns: 280px 1fr;
+  }
+}
+
+.booth-sidebar {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: fit-content;
+}
+
+.booth-sidebar h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.tree-node-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tree-node-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+.tree-node-btn:hover, .tree-node-btn.active {
+  background: rgba(34, 211, 238, 0.1);
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+.tree-node-btn .node-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.tree-node-btn.active .node-title {
+  color: #22d3ee;
+}
+
+/* Content Panel Styles */
+.booth-content-card {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 24px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.content-inner-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.content-inner-desc {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* 3D Model Stage Viewer Container */
+.model-stage-container {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.7));
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.model-badge-overlay {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #22d3ee;
+  backdrop-filter: blur(8px);
+}
+
+/* Simulated 3D Isometric Structure Graphics */
+.booth-3d-graphic {
+  position: relative;
+  width: 180px;
+  height: 140px;
+  transform-style: preserve-3d;
+  transform: perspective(600px) rotateX(15deg) rotateY(-25deg);
+  transition: transform 0.5s ease;
+}
+
+.booth-3d-graphic:hover {
+  transform: perspective(600px) rotateX(10deg) rotateY(-10deg);
+}
+
+.cube-wall {
+  position: absolute;
+  background: rgba(34, 211, 238, 0.1);
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  backdrop-filter: blur(4px);
+}
+
+.wall-back {
+  width: 140px;
+  height: 100px;
+  top: 0;
+  left: 20px;
+  transform: translateZ(-50px);
+}
+
+.wall-left {
+  width: 100px;
+  height: 100px;
+  top: 0;
+  left: -30px;
+  transform: rotateY(-90deg) translateZ(50px);
+}
+
+.wall-floor {
+  width: 140px;
+  height: 100px;
+  top: 100px;
+  left: 20px;
+  transform: rotateX(90deg) translateZ(50px);
+  background: rgba(34, 211, 238, 0.2);
+}
+
+.booth-holo-glow {
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.3) 0%, transparent 70%);
+  border-radius: 50%;
+  position: absolute;
+  bottom: -20px;
+  filter: blur(10px);
+}
+
+/* 3D Model Selector Cards */
+.model-selector-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.model-card-option {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.model-card-option:hover, .model-card-option.active {
+  background: rgba(34, 211, 238, 0.08);
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+.model-card-option h6 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 2px 0;
+}
+
+.model-card-option span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* Floor Plan Grid UI */
+.floor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.floor-booth-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  border-radius: 14px;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.floor-booth-box.available {
+  border-color: rgba(52, 211, 153, 0.3);
+  background: rgba(52, 211, 153, 0.05);
+}
+
+.floor-booth-box.booked {
+  opacity: 0.5;
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.floor-booth-box h5 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px 0;
+}
+
+.floor-booth-box span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* Action Buttons & Inputs */
+.booth-action-btn {
+  background: #22d3ee;
+  color: #0f172a;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: fit-content;
+}
+
+.booth-action-btn:hover {
+  background: #06b6d4;
+}
+
+.booth-input {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px 16px;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 13px;
+  outline: none;
+  width: 100%;
+}
+
+.booth-input:focus {
+  border-color: rgba(34, 211, 238, 0.4);
+}

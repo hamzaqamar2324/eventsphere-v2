@@ -1,0 +1,294 @@
+/* ==========================================================================
+   Analytics Page - Dedicated External CSS
+   ========================================================================== */
+
+.ana-page-container {
+  padding: 2rem;
+  background-color: #070d1b;
+  min-height: 100vh;
+  color: #f3f4f6;
+  font-family: inherit;
+}
+
+.ana-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Page Header */
+.ana-page-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 1rem;
+}
+
+.ana-breadcrumb {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-bottom: 0.35rem;
+}
+
+.ana-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.25rem 0;
+}
+
+.ana-subtitle {
+  font-size: 0.875rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* Stats Grid */
+.ana-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+@media (min-width: 768px) {
+  .ana-stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.ana-stat-card {
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.85rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  box-shadow: 0 4px 15px -2px rgba(0, 0, 0, 0.3);
+}
+
+.ana-stat-icon-box {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ana-stat-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.ana-stat-val {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0.2rem 0 0 0;
+}
+
+/* Grids Layout */
+.ana-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .ana-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.ana-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .ana-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Card Containers */
+.ana-card {
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+.ana-card-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ana-card-header h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.ana-card-header p {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin: 0.2rem 0 0 0;
+}
+
+.ana-card-body {
+  padding: 1.25rem 1.5rem;
+  flex: 1;
+}
+
+.country-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Custom Tooltip */
+.ana-tooltip {
+  background-color: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  font-size: 0.75rem;
+}
+
+.ana-tooltip-label {
+  color: #94a3b8;
+  margin: 0 0 0.5rem 0;
+}
+
+.ana-tooltip-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ana-tooltip-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+}
+
+.ana-tooltip-text {
+  color: #ffffff;
+}
+
+/* Progress Bars & Traffic List */
+.ana-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ana-progress-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ana-progress-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  width: 7rem;
+  flex-shrink: 0;
+}
+
+.ana-progress-track {
+  flex: 1;
+  height: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.ana-progress-fill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.7s ease;
+}
+
+.ana-progress-val {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  width: 2.5rem;
+  text-align: right;
+}
+
+.ana-space-y {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ana-device-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+/* Country Breakdown Rows */
+.ana-country-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ana-country-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ana-country-flag {
+  font-size: 1rem;
+}
+
+.ana-country-name {
+  font-size: 0.75rem;
+  color: #cbd5e1;
+}
+
+.ana-country-stats {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ana-country-track {
+  width: 4rem;
+  height: 0.375rem;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.ana-country-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background-color: #38BDF8;
+}
+
+.ana-country-val {
+  font-size: 0.75rem;
+  color: #ffffff;
+  width: 3.5rem;
+  text-align: right;
+}
